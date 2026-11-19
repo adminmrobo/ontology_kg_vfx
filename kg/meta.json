@@ -1,0 +1,43 @@
+{
+ "title": "온톨로지를 VFX로 그리면",
+ "number": "온톨로지 편",
+ "series": "자연어 분석과 LLM 연구실",
+ "about": [
+  "lab:concept/ontology",
+  "lab:concept/knowledge-graph",
+  "lab:concept/graph-visualization",
+  "lab:concept/vfx-3d-graph"
+ ],
+ "basedOn": [
+  "noy2001ontology",
+  "w3c2014rdf",
+  "w3c2012owl"
+ ],
+ "educationalLevel": "입문",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "date": "2026-11-19",
+ "version": "1.0",
+ "language": [
+  "ko"
+ ],
+ "license": "CC BY-NC 4.0",
+ "url": "https://adminmrobo.github.io/ontology_kg_vfx/",
+ "registry": "KG_00_registry 0.2",
+ "learningResourceType": "explainer",
+ "seeAlso": "",
+ "domain": [
+  "ai"
+ ],
+ "suggestedCitation": "안상선 (2026). 온톨로지를 VFX로 그리면. 자연어 분석과 LLM 연구실 · 온톨로지 편, v1.0."
+}

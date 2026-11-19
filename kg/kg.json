@@ -1,0 +1,2486 @@
+{
+ "version": "1.0",
+ "page": "index",
+ "nodes": [
+  {
+   "id": "lab:concept/ontology",
+   "type": "Concept",
+   "label": {
+    "ko": "온톨로지",
+    "en": "Ontology"
+   },
+   "page": "index",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "개념·관계·속성·규칙을 명시적으로 정한 공유 가능한 지식 모델."
+   }
+  },
+  {
+   "id": "lab:concept/class",
+   "type": "Concept",
+   "label": {
+    "ko": "클래스",
+    "en": "Class"
+   },
+   "page": "index",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "사물이나 개념의 종류."
+   }
+  },
+  {
+   "id": "lab:concept/subclass",
+   "type": "Concept",
+   "label": {
+    "ko": "하위 클래스",
+    "en": "Subclass"
+   },
+   "page": "index",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "더 구체적인 하위 종류. is-a 관계가 자연스러워야 한다."
+   }
+  },
+  {
+   "id": "lab:concept/instance",
+   "type": "Concept",
+   "label": {
+    "ko": "인스턴스",
+    "en": "Instance"
+   },
+   "page": "index",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "클래스에 속한 실제 개별 대상."
+   }
+  },
+  {
+   "id": "lab:concept/predicate",
+   "type": "Concept",
+   "label": {
+    "ko": "술어",
+    "en": "Predicate"
+   },
+   "page": "index",
+   "anchor": "#lv2",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "주어에 대해 성질이나 관계를 서술하는, 뜻이 정해진 속성."
+   }
+  },
+  {
+   "id": "lab:concept/domain-range",
+   "type": "Concept",
+   "label": {
+    "ko": "정의역·치역",
+    "en": "Domain and range"
+   },
+   "page": "index",
+   "anchor": "#lv2",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "술어의 앞자리·뒷자리에 올 수 있는 종류에 대한 약속."
+   }
+  },
+  {
+   "id": "lab:concept/triple",
+   "type": "Concept",
+   "label": {
+    "ko": "트리플",
+    "en": "Triple"
+   },
+   "page": "index",
+   "anchor": "#lv2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "주어–술어–목적어 세 칸으로 적은 사실 한 줄."
+   }
+  },
+  {
+   "id": "lab:concept/knowledge-graph",
+   "type": "Concept",
+   "label": {
+    "ko": "지식 그래프",
+    "en": "Knowledge graph"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "트리플로 이은 사실의 묶음."
+   }
+  },
+  {
+   "id": "lab:concept/inference",
+   "type": "Concept",
+   "label": {
+    "ko": "추론",
+    "en": "Inference"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "규칙을 따라 적지 않은 사실을 끌어내는 일."
+   }
+  },
+  {
+   "id": "lab:concept/data-integration",
+   "type": "Concept",
+   "label": {
+    "ko": "데이터 통합",
+    "en": "Data integration"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "다른 시스템의 항목명을 같은 개념에 맞춰 함께 쓰게 하는 일."
+   }
+  },
+  {
+   "id": "lab:concept/linked-open-data",
+   "type": "Concept",
+   "label": {
+    "ko": "LOD",
+    "en": "Linked Open Data"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "URI로 이름 붙이고 RDF로 적어 다른 데이터와 이어 공개한 데이터."
+   }
+  },
+  {
+   "id": "lab:concept/graph-visualization",
+   "type": "Concept",
+   "label": {
+    "ko": "그래프 시각화",
+    "en": "Graph visualization"
+   },
+   "page": "index",
+   "anchor": "#lv4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "evaluation",
+   "definition": {
+    "ko": "점과 선으로 관계를 그려 보는 일."
+   }
+  },
+  {
+   "id": "lab:concept/hairball",
+   "type": "Concept",
+   "label": {
+    "ko": "헤어볼",
+    "en": "Hairball"
+   },
+   "page": "index",
+   "anchor": "#lv4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "점이 많아 평면 그래프가 실타래처럼 엉킨 상태."
+   }
+  },
+  {
+   "id": "lab:concept/vfx-3d-graph",
+   "type": "Concept",
+   "label": {
+    "ko": "VFX 3D 그래프",
+    "en": "VFX-style 3D graph"
+   },
+   "page": "index",
+   "anchor": "#lv5",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "깊이·시간·빛을 더해 층과 경로를 보여 주는 3D 지식 그래프 그림."
+   }
+  },
+  {
+   "id": "lab:concept/perspective-projection",
+   "type": "Concept",
+   "label": {
+    "ko": "원근 투영",
+    "en": "Perspective projection"
+   },
+   "page": "index",
+   "anchor": "#lv5",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "3D 점을 닮음비로 화면에 옮기는 방법. x′ = x·f/(f+z)."
+   }
+  },
+  {
+   "id": "lab:concept/subgraph",
+   "type": "Concept",
+   "label": {
+    "ko": "부분 그래프",
+    "en": "Subgraph"
+   },
+   "page": "index",
+   "anchor": "#lv5",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "질문에 답하는 데 필요한 점과 선만 떼어 낸 그래프."
+   }
+  },
+  {
+   "id": "lab:concept/ai-agent",
+   "type": "Concept",
+   "label": {
+    "ko": "에이전트",
+    "en": "AI agent"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "systems",
+   "definition": {
+    "ko": "목표를 받아 여러 도구를 차례로 부르며 일을 이어 가는 AI 사용 방식."
+   }
+  },
+  {
+   "id": "lab:concept/rag",
+   "type": "Concept",
+   "label": {
+    "ko": "RAG",
+    "en": "Retrieval-augmented generation"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "language",
+   "definition": {
+    "ko": "찾아온 자료를 붙여 LLM이 답하게 하는 방식."
+   }
+  },
+  {
+   "id": "lab:concept/positive-semidefinite",
+   "type": "Concept",
+   "label": {
+    "ko": "양의 준정부호 행렬",
+    "en": "Positive semidefinite matrix"
+   },
+   "page": "index",
+   "anchor": "#sum",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "math",
+   "definition": {
+    "ko": "모든 벡터 v에 대해 v*Av ≥ 0인 행렬."
+   }
+  },
+  {
+   "id": "lab:concept/quotient-space",
+   "type": "Concept",
+   "label": {
+    "ko": "몫공간",
+    "en": "Quotient space"
+   },
+   "page": "index",
+   "anchor": "#sum",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "math",
+   "definition": {
+    "ko": "구분할 수 없는 것끼리 하나로 묶은 공간 V/null(A)."
+   }
+  },
+  {
+   "id": "lab:concept/geometric-ontology",
+   "type": "Concept",
+   "label": {
+    "ko": "기하학적 온톨로지",
+    "en": "Geometric ontology"
+   },
+   "page": "index",
+   "anchor": "#sum",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph",
+   "definition": {
+    "ko": "유사도의 기하로 같은 뜻을 묶는 규칙을 적는다는 저자 메모의 아이디어."
+   }
+  },
+  {
+   "id": "lab:method/rdf",
+   "type": "Method",
+   "label": {
+    "ko": "RDF",
+    "en": "RDF"
+   },
+   "page": "index",
+   "anchor": "#lv2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph"
+  },
+  {
+   "id": "lab:method/rdfs",
+   "type": "Method",
+   "label": {
+    "ko": "RDFS",
+    "en": "RDF Schema"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph"
+  },
+  {
+   "id": "lab:method/owl",
+   "type": "Method",
+   "label": {
+    "ko": "OWL",
+    "en": "OWL 2"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph"
+  },
+  {
+   "id": "lab:method/sparql",
+   "type": "Method",
+   "label": {
+    "ko": "SPARQL",
+    "en": "SPARQL"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph"
+  },
+  {
+   "id": "lab:method/shacl",
+   "type": "Method",
+   "label": {
+    "ko": "SHACL",
+    "en": "SHACL"
+   },
+   "page": "index",
+   "anchor": "#start",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph"
+  },
+  {
+   "id": "lab:method/force-directed-layout",
+   "type": "Method",
+   "label": {
+    "ko": "힘 배치(Fruchterman–Reingold)",
+    "en": "Force-directed layout"
+   },
+   "page": "index",
+   "anchor": "#lv4",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "evaluation"
+  },
+  {
+   "id": "lab:method/layered-3d-layout",
+   "type": "Method",
+   "label": {
+    "ko": "3D 층 배치",
+    "en": "Layered 3D layout"
+   },
+   "page": "index",
+   "anchor": "#lv5",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "evaluation"
+  },
+  {
+   "id": "lab:method/rule-inference",
+   "type": "Method",
+   "label": {
+    "ko": "규칙 추론",
+    "en": "Rule-based inference"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph"
+  },
+  {
+   "id": "lab:limitation/class-no-relation",
+   "type": "Limitation",
+   "label": {
+    "ko": "클래스만으로는 관계를 적을 수 없다",
+    "en": "클래스만으로는 관계를 적을 수 없다"
+   },
+   "page": "index",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph"
+  },
+  {
+   "id": "lab:limitation/unwritten-facts",
+   "type": "Limitation",
+   "label": {
+    "ko": "적지 않은 사실은 모른다",
+    "en": "적지 않은 사실은 모른다"
+   },
+   "page": "index",
+   "anchor": "#lv2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph"
+  },
+  {
+   "id": "lab:limitation/list-hard-to-read",
+   "type": "Limitation",
+   "label": {
+    "ko": "트리플 목록은 읽기 어렵다",
+    "en": "트리플 목록은 읽기 어렵다"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph"
+  },
+  {
+   "id": "lab:limitation/flat-two-axes",
+   "type": "Limitation",
+   "label": {
+    "ko": "평면은 축이 두 개뿐이라 점이 많으면 엉킨다",
+    "en": "평면은 축이 두 개뿐이라 점이 많으면 엉킨다"
+   },
+   "page": "index",
+   "anchor": "#lv4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph"
+  },
+  {
+   "id": "lab:limitation/perspective-size-distortion",
+   "type": "Limitation",
+   "label": {
+    "ko": "원근이 크기 비교를 왜곡한다",
+    "en": "원근이 크기 비교를 왜곡한다"
+   },
+   "page": "index",
+   "anchor": "#lv5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "graph"
+  },
+  {
+   "id": "lab:analogy/drawer",
+   "type": "Analogy",
+   "label": {
+    "ko": "서랍장(서랍 안의 작은 서랍)",
+    "en": "서랍장(서랍 안의 작은 서랍)"
+   },
+   "page": "index",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:analogy/family-tree",
+   "type": "Analogy",
+   "label": {
+    "ko": "가족 관계도",
+    "en": "가족 관계도"
+   },
+   "page": "index",
+   "anchor": "#lv1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:analogy/syllogism",
+   "type": "Analogy",
+   "label": {
+    "ko": "삼단논법",
+    "en": "삼단논법"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:analogy/subway-map",
+   "type": "Analogy",
+   "label": {
+    "ko": "지하철 노선도",
+    "en": "지하철 노선도"
+   },
+   "page": "index",
+   "anchor": "#lv4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:analogy/flashlight",
+   "type": "Analogy",
+   "label": {
+    "ko": "손전등으로 길 비추기",
+    "en": "손전등으로 길 비추기"
+   },
+   "page": "index",
+   "anchor": "#lv5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:analogy/spring",
+   "type": "Analogy",
+   "label": {
+    "ko": "점마다 단 용수철",
+    "en": "점마다 단 용수철"
+   },
+   "page": "index",
+   "anchor": "#lv4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:sim/s1-p1-drawer",
+   "type": "Simulation",
+   "label": {
+    "ko": "실험 1 서랍에 넣기",
+    "en": "실험 1 서랍에 넣기"
+   },
+   "page": "index",
+   "anchor": "#p1",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:sim/s1-p2-triple",
+   "type": "Simulation",
+   "label": {
+    "ko": "실험 2 트리플 만들기",
+    "en": "실험 2 트리플 만들기"
+   },
+   "page": "index",
+   "anchor": "#p2",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:sim/s1-p3-inference",
+   "type": "Simulation",
+   "label": {
+    "ko": "실험 3 추론 켜기",
+    "en": "실험 3 추론 켜기"
+   },
+   "page": "index",
+   "anchor": "#p3",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:sim/s1-p4-flat",
+   "type": "Simulation",
+   "label": {
+    "ko": "실험 4 평면 그래프",
+    "en": "Flat graph lab"
+   },
+   "page": "index",
+   "anchor": "#p4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:sim/s1-p5-vfx",
+   "type": "Simulation",
+   "label": {
+    "ko": "실험 5 VFX 3D 지식 그래프",
+    "en": "실험 5 VFX 3D 지식 그래프"
+   },
+   "page": "index",
+   "anchor": "#p5",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:sim/s1-duel",
+   "type": "Simulation",
+   "label": {
+    "ko": "대결 2D vs 3D",
+    "en": "대결 2D vs 3D"
+   },
+   "page": "index",
+   "anchor": "#duel",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:metric/size-reading-error",
+   "type": "Metric",
+   "label": {
+    "ko": "크기 읽기 오차",
+    "en": "Size reading error"
+   },
+   "page": "index",
+   "anchor": "#duel",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "evaluation"
+  },
+  {
+   "id": "lab:metric/layer-mixing",
+   "type": "Metric",
+   "label": {
+    "ko": "층 섞임",
+    "en": "Layer mixing"
+   },
+   "page": "index",
+   "anchor": "#p4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "evaluation"
+  },
+  {
+   "id": "lab:metric/readable-labels",
+   "type": "Metric",
+   "label": {
+    "ko": "읽히는 이름표",
+    "en": "Readable labels"
+   },
+   "page": "index",
+   "anchor": "#p4",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "evaluation"
+  },
+  {
+   "id": "lab:work/ahn2026psdmemo",
+   "type": "Work",
+   "label": {
+    "ko": "양준정치 행렬을 들여다보다 얻은 깨달음",
+    "en": "양준정치 행렬을 들여다보다 얻은 깨달음"
+   },
+   "page": "index",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/noy2001ontology",
+   "type": "Work",
+   "label": {
+    "ko": "Ontology Development 101: A Guide to Creating Your First Ont",
+    "en": "Ontology Development 101: A Guide to Creating Your First Ont"
+   },
+   "page": "index",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/w3c2014rdf",
+   "type": "Work",
+   "label": {
+    "ko": "RDF 1.1 Concepts and Abstract Syntax",
+    "en": "RDF 1.1 Concepts and Abstract Syntax"
+   },
+   "page": "index",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/w3c2012owl",
+   "type": "Work",
+   "label": {
+    "ko": "OWL 2 Web Ontology Language Document Overview (Second Editio",
+    "en": "OWL 2 Web Ontology Language Document Overview (Second Editio"
+   },
+   "page": "index",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/w3c2013sparql",
+   "type": "Work",
+   "label": {
+    "ko": "SPARQL 1.1 Query Language",
+    "en": "SPARQL 1.1 Query Language"
+   },
+   "page": "index",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/w3c2017shacl",
+   "type": "Work",
+   "label": {
+    "ko": "Shapes Constraint Language (SHACL)",
+    "en": "Shapes Constraint Language (SHACL)"
+   },
+   "page": "index",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/bernerslee2006linked",
+   "type": "Work",
+   "label": {
+    "ko": "Linked Data — Design Issues",
+    "en": "Linked Data — Design Issues"
+   },
+   "page": "index",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/fruchterman1991graph",
+   "type": "Work",
+   "label": {
+    "ko": "Graph drawing by force-directed placement",
+    "en": "Graph drawing by force-directed placement"
+   },
+   "page": "index",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/wikipedia2026force",
+   "type": "Work",
+   "label": {
+    "ko": "Force-directed graph drawing; Definite matrix",
+    "en": "Force-directed graph drawing; Definite matrix"
+   },
+   "page": "index",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:claim/onto-definition",
+   "type": "Claim",
+   "label": {
+    "ko": "온톨로지는 개념·관계·속성·규칙을 명시적으로 정한 공유 지식 모델",
+    "en": "온톨로지는 개념·관계·속성·규칙을 명시적으로 정한 공유 지식 모델"
+   },
+   "page": "index",
+   "anchor": "#lv1",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "asOf": "2026-11-19",
+   "source": [
+    {
+     "ref": "noy2001ontology",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/onto-7-steps",
+   "type": "Claim",
+   "label": {
+    "ko": "온톨로지 개발은 범위→재사용 조사→용어→계층→속성→제약→인스턴스 순으로 반복",
+    "en": "온톨로지 개발은 범위→재사용 조사→용어→계층→속성→제약→인스턴스 순으로 반복"
+   },
+   "page": "index",
+   "anchor": "#lv1",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "asOf": "2026-11-19",
+   "source": [
+    {
+     "ref": "noy2001ontology",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/triple-sentence",
+   "type": "Claim",
+   "label": {
+    "ko": "RDF 트리플은 주어·술어·목적어로 된 하나의 진술",
+    "en": "RDF 트리플은 주어·술어·목적어로 된 하나의 진술"
+   },
+   "page": "index",
+   "anchor": "#lv2",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "asOf": "2026-11-19",
+   "source": [
+    {
+     "ref": "w3c2014rdf",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/owl-reasoning",
+   "type": "Claim",
+   "label": {
+    "ko": "OWL은 온톨로지의 의미와 규칙을 컴퓨터가 추론하게 하는 W3C 표준 언어",
+    "en": "OWL은 온톨로지의 의미와 규칙을 컴퓨터가 추론하게 하는 W3C 표준 언어"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "asOf": "2026-11-19",
+   "source": [
+    {
+     "ref": "w3c2012owl",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/sparql-query",
+   "type": "Claim",
+   "label": {
+    "ko": "SPARQL은 RDF 그래프에 질의하는 W3C 표준",
+    "en": "SPARQL은 RDF 그래프에 질의하는 W3C 표준"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "asOf": "2026-11-19",
+   "source": [
+    {
+     "ref": "w3c2013sparql",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/shacl-validate",
+   "type": "Claim",
+   "label": {
+    "ko": "SHACL은 RDF 데이터가 정해진 모양(약속)을 지키는지 검사",
+    "en": "SHACL은 RDF 데이터가 정해진 모양(약속)을 지키는지 검사"
+   },
+   "page": "index",
+   "anchor": "#start",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "asOf": "2026-11-19",
+   "source": [
+    {
+     "ref": "w3c2017shacl",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/lod-principles",
+   "type": "Claim",
+   "label": {
+    "ko": "Linked Data는 URI로 이름 붙이고, HTTP로 찾게 하고, 유용한 정보를 주고, 다른 URI와 잇는 네 원칙",
+    "en": "Linked Data는 URI로 이름 붙이고, HTTP로 찾게 하고, 유용한 정보를 주고, 다른 URI와 잇는 네 원칙"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "asOf": "2026-11-19",
+   "source": [
+    {
+     "ref": "bernerslee2006linked",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/fr-forces",
+   "type": "Claim",
+   "label": {
+    "ko": "힘 배치는 이어진 점은 당기고 모든 점은 밀어내며 자리를 잡는다",
+    "en": "힘 배치는 이어진 점은 당기고 모든 점은 밀어내며 자리를 잡는다"
+   },
+   "page": "index",
+   "anchor": "#lv4",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "asOf": "2026-11-19",
+   "source": [
+    {
+     "ref": "fruchterman1991graph",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/psd-quotient-inner",
+   "type": "Claim",
+   "label": {
+    "ko": "양의 준정부호 A의 세미 내적은 몫공간 V/null(A)에서 내적이 된다",
+    "en": "양의 준정부호 A의 세미 내적은 몫공간 V/null(A)에서 내적이 된다"
+   },
+   "page": "index",
+   "anchor": "#sum",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "asOf": "2026-11-19",
+   "source": [
+    {
+     "ref": "wikipedia2026force",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/inference-count",
+   "type": "Claim",
+   "label": {
+    "ko": "예시 그래프에서 추론으로 트리플이 104개→176개→216개로 는다 (페이지 계산)",
+    "en": "예시 그래프에서 추론으로 트리플이 104개→176개→216개로 는다 (페이지 계산)"
+   },
+   "page": "index",
+   "anchor": "#p3",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "asOf": "2026-11-19",
+   "source": [
+    {
+     "ref": "page2026calc",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/duel-a",
+   "type": "Claim",
+   "label": {
+    "ko": "크기 읽기 오차: 2D 0%, 3D 16% (예시 그래프, 페이지 계산)",
+    "en": "크기 읽기 오차: 2D 0%, 3D 16% (예시 그래프, 페이지 계산)"
+   },
+   "page": "index",
+   "anchor": "#duel",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "asOf": "2026-11-19",
+   "source": [
+    {
+     "ref": "page2026calc",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/duel-b",
+   "type": "Claim",
+   "label": {
+    "ko": "층 섞임: 2D 63%, 3D 층 배치 21% (점 398개, 페이지 계산)",
+    "en": "층 섞임: 2D 63%, 3D 층 배치 21% (점 398개, 페이지 계산)"
+   },
+   "page": "index",
+   "anchor": "#duel",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "asOf": "2026-11-19",
+   "source": [
+    {
+     "ref": "page2026calc",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:question/s1-2d-layered",
+   "type": "Question",
+   "label": {
+    "ko": "평면에서도 층으로 배치하면 3D와 얼마나 차이 날까?",
+    "en": "평면에서도 층으로 배치하면 3D와 얼마나 차이 날까?"
+   },
+   "page": "index",
+   "anchor": "#duel",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:question/s1-perspective-fix",
+   "type": "Question",
+   "label": {
+    "ko": "원근 왜곡 없이 깊이를 쓰는 그림(정사영 등)은 어떨까?",
+    "en": "원근 왜곡 없이 깊이를 쓰는 그림(정사영 등)은 어떨까?"
+   },
+   "page": "index",
+   "anchor": "#lv5",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:question/s1-geometric-onto",
+   "type": "Question",
+   "label": {
+    "ko": "유사도 행렬의 기하로 온톨로지 규칙을 적을 수 있을까?",
+    "en": "유사도 행렬의 기하로 온톨로지 규칙을 적을 수 있을까?"
+   },
+   "page": "index",
+   "anchor": "#sum",
+   "level": 2,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "mentioned",
+   "match": [],
+   "domain": [
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:claim/predicate-not-relation",
+   "type": "Claim",
+   "label": {
+    "ko": "트리플의 가운데 칸은 연결보다 서술에 초점이 있어 술어라고 부른다",
+    "en": "트리플의 가운데 칸은 연결보다 서술에 초점이 있어 술어라고 부른다"
+   },
+   "page": "index",
+   "anchor": "#lv2",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "asOf": "2026-11-19",
+   "source": [
+    {
+     "ref": "w3c2014rdf",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/onto-integration",
+   "type": "Claim",
+   "label": {
+    "ko": "온톨로지는 다른 데이터의 의미를 맞춰 통합과 상호운용을 돕는다",
+    "en": "온톨로지는 다른 데이터의 의미를 맞춰 통합과 상호운용을 돕는다"
+   },
+   "page": "index",
+   "anchor": "#lv3",
+   "level": 3,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "asOf": "2026-11-19",
+   "source": [
+    {
+     "ref": "noy2001ontology",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/psd-memo-geometric",
+   "type": "Claim",
+   "label": {
+    "ko": "저자 메모: 양의 준정부호 행렬의 몫공간에서 모순 없는 기하를 만들 수 있고, 이를 기하학적 온톨로지로 발전시킬 수 있다",
+    "en": "저자 메모: 양의 준정부호 행렬의 몫공간에서 모순 없는 기하를 만들 수 있고, 이를 기하학적 온톨로지로 발전시킬 수 있다"
+   },
+   "page": "index",
+   "anchor": "#sum",
+   "level": 3,
+   "status": "known",
+   "confidence": "low",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "asOf": "2026-11-19",
+   "source": [
+    {
+     "ref": "ahn2026psdmemo",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:work/page2026calc",
+   "type": "Work",
+   "label": {
+    "ko": "예시 지식 그래프와 페이지 계산",
+    "en": "Example KG and in-page computation"
+   },
+   "page": "index",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/ontology",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/knowledge-graph",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/triple",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/inference",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/rdf",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/rdfs",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/owl",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/sparql",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/rule-inference",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/rag",
+   "p": "lab:broader",
+   "o": "lab:topic/rag",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/positive-semidefinite",
+   "p": "lab:broader",
+   "o": "lab:topic/embedding-space",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/class",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/subclass",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/instance",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/predicate",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/domain-range",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/data-integration",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/linked-open-data",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/shacl",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/subgraph",
+   "p": "lab:broader",
+   "o": "lab:topic/knowledge-graph",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/graph-visualization",
+   "p": "lab:broader",
+   "o": "lab:area/graph",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/hairball",
+   "p": "lab:broader",
+   "o": "lab:area/graph",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/vfx-3d-graph",
+   "p": "lab:broader",
+   "o": "lab:area/graph",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/perspective-projection",
+   "p": "lab:broader",
+   "o": "lab:area/graph",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/force-directed-layout",
+   "p": "lab:broader",
+   "o": "lab:area/graph",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/layered-3d-layout",
+   "p": "lab:broader",
+   "o": "lab:area/graph",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/ai-agent",
+   "p": "lab:broader",
+   "o": "lab:area/systems",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/quotient-space",
+   "p": "lab:broader",
+   "o": "lab:topic/embedding-space",
+   "anchor": "#sum",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/geometric-ontology",
+   "p": "lab:broader",
+   "o": "lab:topic/embedding-space",
+   "anchor": "#sum",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/class",
+   "p": "lab:partOf",
+   "o": "lab:concept/ontology",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/subclass",
+   "p": "lab:partOf",
+   "o": "lab:concept/ontology",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/instance",
+   "p": "lab:partOf",
+   "o": "lab:concept/ontology",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/predicate",
+   "p": "lab:partOf",
+   "o": "lab:concept/ontology",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/class",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/subclass",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/subclass",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/instance",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/ontology",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/triple",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/triple",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/knowledge-graph",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/knowledge-graph",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/graph-visualization",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/graph-visualization",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/vfx-3d-graph",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/domain-range",
+   "p": "lab:partOf",
+   "o": "lab:concept/predicate",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/predicate",
+   "p": "lab:partOf",
+   "o": "lab:concept/triple",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/rdf",
+   "p": "lab:partOf",
+   "o": "lab:concept/triple",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/rdfs",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/owl",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/rdfs",
+   "p": "lab:partOf",
+   "o": "lab:concept/inference",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/rule-inference",
+   "p": "lab:partOf",
+   "o": "lab:concept/inference",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/sparql",
+   "p": "lab:partOf",
+   "o": "lab:concept/knowledge-graph",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/shacl",
+   "p": "lab:partOf",
+   "o": "lab:concept/knowledge-graph",
+   "anchor": "#start",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/linked-open-data",
+   "p": "lab:partOf",
+   "o": "lab:concept/knowledge-graph",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/data-integration",
+   "p": "lab:partOf",
+   "o": "lab:concept/knowledge-graph",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/ontology",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/class-no-relation",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/class-no-relation",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/triple",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/triple",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/unwritten-facts",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/unwritten-facts",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/inference",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/knowledge-graph",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/list-hard-to-read",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/list-hard-to-read",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/graph-visualization",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/graph-visualization",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/flat-two-axes",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:limitation/flat-two-axes",
+   "p": "lab:addressedBy",
+   "o": "lab:concept/vfx-3d-graph",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/hairball",
+   "p": "lab:relatedTo",
+   "o": "lab:limitation/flat-two-axes",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/vfx-3d-graph",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/perspective-size-distortion",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/perspective-projection",
+   "p": "lab:relatedTo",
+   "o": "lab:limitation/perspective-size-distortion",
+   "anchor": "#lv5",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/graph-visualization",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/s1-p4-flat",
+   "anchor": "#p4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/vfx-3d-graph",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/graph-visualization",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/layered-3d-layout",
+   "p": "lab:partOf",
+   "o": "lab:concept/vfx-3d-graph",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/perspective-projection",
+   "p": "lab:partOf",
+   "o": "lab:concept/vfx-3d-graph",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/subgraph",
+   "p": "lab:partOf",
+   "o": "lab:concept/vfx-3d-graph",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/force-directed-layout",
+   "p": "lab:partOf",
+   "o": "lab:concept/graph-visualization",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/knowledge-graph",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/rag",
+   "anchor": "#lv3",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/ai-agent",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/knowledge-graph",
+   "anchor": "#lv3",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/positive-semidefinite",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/quotient-space",
+   "anchor": "#sum",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/quotient-space",
+   "p": "lab:partOf",
+   "o": "lab:concept/geometric-ontology",
+   "anchor": "#sum",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/geometric-ontology",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/ontology",
+   "anchor": "#sum",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:analogy/drawer",
+   "p": "lab:analogyOf",
+   "o": "lab:concept/ontology",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:analogy/family-tree",
+   "p": "lab:analogyOf",
+   "o": "lab:concept/ontology",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:analogy/syllogism",
+   "p": "lab:analogyOf",
+   "o": "lab:concept/inference",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:analogy/subway-map",
+   "p": "lab:analogyOf",
+   "o": "lab:concept/graph-visualization",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:analogy/flashlight",
+   "p": "lab:analogyOf",
+   "o": "lab:concept/subgraph",
+   "anchor": "#lv5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:analogy/spring",
+   "p": "lab:analogyOf",
+   "o": "lab:method/force-directed-layout",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/class",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/s1-p1-drawer",
+   "anchor": "#p1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/domain-range",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/s1-p2-triple",
+   "anchor": "#p2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/inference",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/s1-p3-inference",
+   "anchor": "#p3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/vfx-3d-graph",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/s1-p5-vfx",
+   "anchor": "#p5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/vfx-3d-graph",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/s1-duel",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/force-directed-layout",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/s1-p4-flat",
+   "anchor": "#p4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/layered-3d-layout",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/s1-p5-vfx",
+   "anchor": "#p5",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/graph-visualization",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/layer-mixing",
+   "anchor": "#p4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/graph-visualization",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/readable-labels",
+   "anchor": "#p4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/vfx-3d-graph",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/size-reading-error",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/vfx-3d-graph",
+   "p": "lab:evaluatedBy",
+   "o": "lab:metric/layer-mixing",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/onto-definition",
+   "p": "lab:assertedIn",
+   "o": "lab:work/noy2001ontology",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/onto-definition",
+   "p": "lab:supports",
+   "o": "lab:concept/ontology",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/onto-definition",
+   "p": "lab:supports",
+   "o": "lab:concept/class",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/onto-definition",
+   "p": "lab:supports",
+   "o": "lab:concept/subclass",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/onto-definition",
+   "p": "lab:supports",
+   "o": "lab:concept/instance",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/onto-7-steps",
+   "p": "lab:assertedIn",
+   "o": "lab:work/noy2001ontology",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/onto-7-steps",
+   "p": "lab:supports",
+   "o": "lab:concept/ontology",
+   "anchor": "#lv1",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/triple-sentence",
+   "p": "lab:assertedIn",
+   "o": "lab:work/w3c2014rdf",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/triple-sentence",
+   "p": "lab:supports",
+   "o": "lab:concept/triple",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/triple-sentence",
+   "p": "lab:supports",
+   "o": "lab:method/rdf",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/triple-sentence",
+   "p": "lab:supports",
+   "o": "lab:concept/predicate",
+   "anchor": "#lv2",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/owl-reasoning",
+   "p": "lab:assertedIn",
+   "o": "lab:work/w3c2012owl",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/owl-reasoning",
+   "p": "lab:supports",
+   "o": "lab:method/owl",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/owl-reasoning",
+   "p": "lab:supports",
+   "o": "lab:concept/inference",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/sparql-query",
+   "p": "lab:assertedIn",
+   "o": "lab:work/w3c2013sparql",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/sparql-query",
+   "p": "lab:supports",
+   "o": "lab:method/sparql",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/shacl-validate",
+   "p": "lab:assertedIn",
+   "o": "lab:work/w3c2017shacl",
+   "anchor": "#start",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/shacl-validate",
+   "p": "lab:supports",
+   "o": "lab:method/shacl",
+   "anchor": "#start",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/lod-principles",
+   "p": "lab:assertedIn",
+   "o": "lab:work/bernerslee2006linked",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/lod-principles",
+   "p": "lab:supports",
+   "o": "lab:concept/linked-open-data",
+   "anchor": "#lv3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/fr-forces",
+   "p": "lab:assertedIn",
+   "o": "lab:work/fruchterman1991graph",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/fr-forces",
+   "p": "lab:supports",
+   "o": "lab:method/force-directed-layout",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/fr-forces",
+   "p": "lab:supports",
+   "o": "lab:concept/graph-visualization",
+   "anchor": "#lv4",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/psd-quotient-inner",
+   "p": "lab:assertedIn",
+   "o": "lab:work/wikipedia2026force",
+   "anchor": "#sum",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/psd-quotient-inner",
+   "p": "lab:supports",
+   "o": "lab:concept/positive-semidefinite",
+   "anchor": "#sum",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/psd-quotient-inner",
+   "p": "lab:supports",
+   "o": "lab:concept/quotient-space",
+   "anchor": "#sum",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/inference-count",
+   "p": "lab:assertedIn",
+   "o": "lab:work/page2026calc",
+   "anchor": "#p3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/inference-count",
+   "p": "lab:supports",
+   "o": "lab:concept/inference",
+   "anchor": "#p3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/inference-count",
+   "p": "lab:supports",
+   "o": "lab:method/rule-inference",
+   "anchor": "#p3",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/duel-a",
+   "p": "lab:assertedIn",
+   "o": "lab:work/page2026calc",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/duel-a",
+   "p": "lab:supports",
+   "o": "lab:metric/size-reading-error",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/duel-b",
+   "p": "lab:assertedIn",
+   "o": "lab:work/page2026calc",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/duel-b",
+   "p": "lab:supports",
+   "o": "lab:metric/layer-mixing",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/duel-b",
+   "p": "lab:supports",
+   "o": "lab:method/layered-3d-layout",
+   "anchor": "#duel",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/vfx-3d-graph",
+   "p": "lab:raises",
+   "o": "lab:question/s1-2d-layered",
+   "anchor": "#duel",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:limitation/perspective-size-distortion",
+   "p": "lab:raises",
+   "o": "lab:question/s1-perspective-fix",
+   "anchor": "#lv5",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:concept/geometric-ontology",
+   "p": "lab:raises",
+   "o": "lab:question/s1-geometric-onto",
+   "anchor": "#sum",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:claim/predicate-not-relation",
+   "p": "lab:assertedIn",
+   "o": "lab:work/w3c2014rdf",
+   "anchor": "#lv2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:claim/predicate-not-relation",
+   "p": "lab:supports",
+   "o": "lab:concept/predicate",
+   "anchor": "#lv2",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:claim/onto-integration",
+   "p": "lab:assertedIn",
+   "o": "lab:work/noy2001ontology",
+   "anchor": "#lv3",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:claim/onto-integration",
+   "p": "lab:supports",
+   "o": "lab:concept/data-integration",
+   "anchor": "#lv3",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:claim/psd-memo-geometric",
+   "p": "lab:assertedIn",
+   "o": "lab:work/ahn2026psdmemo",
+   "anchor": "#sum",
+   "confidence": "low"
+  },
+  {
+   "s": "lab:claim/psd-memo-geometric",
+   "p": "lab:supports",
+   "o": "lab:concept/geometric-ontology",
+   "anchor": "#sum",
+   "confidence": "low"
+  }
+ ]
+}
